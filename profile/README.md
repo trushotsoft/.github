@@ -2,7 +2,7 @@
   <img src="./images/qunxiang-animated.svg" width="600" alt="群像设计工作室标志绘制动画">
 </p>
 
-<h1 align="center">群像软件 trushotsoft</h1>
+<h1 align="center">群像软件 TrushotSoft</h1>
 
 <p align="center"><strong>小物有大用，一事见真章。</strong></p>
 
