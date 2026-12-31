@@ -4,7 +4,7 @@
 
 <h1 align="center">群像软件 TrushotSoft</h1>
 
-<p align="center"><strong>小物有大用，一事见真章。</strong></p>
+<p align="center">小物有大用，一事见真章。</p>
 
 我们是群像设计工作室，从日常设计与办公中的真实需求出发，开发轻量、实用的软件，让重复的工作更简单。
 
@@ -30,4 +30,4 @@
 
 遇到问题或有功能建议，欢迎到对应项目的 **Issues** 留言，并注明软件版本、系统环境、操作步骤、预期结果与实际结果。复现问题时请使用示例文件，勿公开客户稿件、个人照片或证书私钥。
 
-[了解群像](https://www.qunxiang.com.cn/about/) · [联系工作室](mailto:hi@qunxiang.com.cn)
+[了解群像](https://www.qunxiang.com.cn/about/) · [联系我们](mailto:hi@qunxiang.com.cn)
